@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отслеживание прогресса в тренажёрном зале</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Отслеживание прогресса в тренажёрном зале</h1>
+        <div class="tabs">
+            <button class="tab active" data-day="1">День 1 — СПИНА + БИЦЕПС</button>
+            <button class="tab" data-day="2">День 2 — НОГИ + ПРЕСС</button>
+            <button class="tab" data-day="3">День 3 — ГРУДЬ + ПЛЕЧИ + ТРИЦЕПС</button>
+        </div>
+        <div class="progress">Прогресс: <span id="progress-count">0</span> / <span id="total-exercises">0</span> упражнений заполнено</div>
+        <div class="table-container">
+            <table id="day-table">
+                <thead>
+                    <tr>
+                        <th>Упражнение</th>
+                        <th>Рабочий вес</th>
+                        <th>Максимальный вес</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    <!-- Данные будут вставлены JavaScript -->
+                </tbody>
+            </table>
+        </div>
+        <div class="buttons">
+            <button id="reset-day">Сбросить данные текущего дня</button>
+            <button id="reset-all">Сбросить всё</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
